@@ -1,0 +1,325 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Bem-vindo</title>
+
+<style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 0;
+            background-color: #f4f4f9;
+            color: #333;
+        }
+        .header {
+            background-color: #25223a;
+            color: #fff;
+            padding: 20px;
+            text-align: center;
+            position: relative;        }
+        .header img {
+            width: 50px;
+            height: 50px;
+            border-radius: 50%;
+            position: absolute;
+            top: 15px;
+            left: 20px;        }
+        .header h1 {
+    font-size: 18px;margin: 0;    }
+ .header p {margin: 5px 0 0;
+            font-size: 14px;
+        }
+
+        .search-bar {
+            display: flex;
+            margin: 20px;
+            border: 1px solid #ddd;
+            border-radius: 8px;
+            overflow: hidden;
+        }
+
+        .search-bar input {
+            flex: 1;
+            padding: 10px;
+            border: none;
+            outline: none;
+        }
+
+        .search-bar button {
+            background-color:#25223a;
+            border: none;
+            color: #fff;
+            padding: 10px 15px;
+            cursor: pointer;
+        }
+
+        .categories {
+            padding: 20px;
+        }
+
+        .categories h2 {
+            margin-bottom: 10px;
+        }
+
+        .category-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(100px, 1fr));
+            gap: 10px;
+        }
+
+        .category {
+            text-align: center;
+            padding: 15px;
+            background-color: #fff;
+            border-radius: 8px;
+            box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+            cursor: pointer;/* mostra a mãozinha */
+            transition: background-color 0.3s, color 0.3s;
+           
+        }
+
+        .category a, footer a {
+  display: block;         /* faz o link ocupar a caixa inteira */
+  text-decoration: none;  /* remove o sublinhado */
+  color: inherit;         /* herda a cor do pai (.category) */
+}
+.category:hover {
+  background-color: #6a5acd; /* muda a cor de fundo */
+  color: white;              /* muda a cor do texto */
+}
+        .category img {
+            width: 40px;
+            height: 40px;
+        }
+
+        .category p {
+            margin-top: 8px;
+            font-size: 14px;
+        }
+
+        .doctors {
+            padding: 20px;
+        }
+
+        .doctors h2 {
+            margin-bottom: 10px;
+        }
+
+        .doctor {
+            display: flex;
+            align-items: center;
+            background-color: #fff;
+            padding: 10px;
+            border-radius: 8px;
+            margin-bottom: 10px;
+            box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+        }
+
+        .doctor img {
+            width: 50px;
+            height: 50px;
+            border-radius: 50%;
+            margin-right: 15px;
+        }
+
+        .doctor-info {
+            flex: 1;
+        }
+
+        .doctor-info h3 {
+            margin: 0;
+            font-size: 16px;
+        }
+
+        .doctor-info p {
+            margin: 5px 0;
+            font-size: 14px;
+            color: #555;
+        }
+
+        .footer {
+            background-color: #c1c0cc;
+            color: #cd1e1e;
+            padding: 10px;
+            display: flex;
+            justify-content: space-around;
+            position: fixed;
+            bottom: 0;
+            width: 100%;   }
+        .footer div {text-align: center;
+        }
+        .footer div img {
+            width: 24px;
+            height: 24px;
+        }
+
+        @media (max-width: 600px) {
+            .doctor {
+                flex-direction: column;
+                align-items: flex-start;
+            }
+
+            .doctor img {
+                margin-bottom: 10px;
+            }
+        }
+
+        img{
+            max-width: 30px;
+            height: auto;
+        }
+    
+    body {
+        font-family: Arial, sans-serif;
+        margin: 0;
+        padding: 0;
+        background-color: #f0f0f0;
+        position: relative;
+        min-height: 100vh;
+    }
+    .header {
+        background-color: #25abf8;
+        padding: 20px;
+        text-align: center;
+        font-size: 24px;
+        color: #333;
+        position: relative;
+    }
+    .header img {
+        position: absolute;
+        top: 15px;
+        left: 20px;
+        width: 50px;
+        height: 50px;
+        border-radius: 50px;
+       
+    }
+    .header h1 {
+        margin: 5px;
+        font-size: 2em;
+        color: #000000;
+        text-shadow: 2px 2px 4px rgb(0, 0, 0, 0.1);
+
+    }
+      
+        .categorias {
+            max-width: 600px;
+            margin: 40px auto 20px auto;
+            background: #fff;
+            border-radius: 10px;
+            box-shadow: 0 2px 8px #e0e0e0;
+            padding: 30px;
+        }
+        .categorias h2 {
+            color: #007bff;
+            text-align: center;
+            margin-bottom: 20px;
+        }
+        .categorias ul {
+            list-style: none;
+            padding: 0;
+            margin: 0 0 20px 0;
+            display: flex;
+            flex-wrap: wrap;
+            gap: 18px;
+            justify-content: center;
+        }
+        .categorias li {
+            background: #e3f0ff;
+            border-radius: 6px;
+            padding: 12px 28px;
+            font-size: 1.1em;
+            color: #2d3a4a;
+            box-shadow: 0 1px 4px #b0c4de;
+            transition: background 0.3s;
+        }
+        .categorias li:hover {
+            background: #cce0ff;
+        }
+        .pesquisa {
+            text-align: center;
+            margin-top: 20px;
+        }
+        .pesquisa input[type="text"] {
+            width: 70%;
+            padding: 10px;
+            font-size: 1em;
+            border: 1px solid #007bff;
+            border-radius: 6px;
+            outline: none;
+        }
+        .pesquisa input[type="submit"] {
+            padding: 10px 18px;
+            font-size: 1em;
+            background: #007bff;
+            color: #fff;
+            border: none;
+            border-radius: 6px;
+            cursor: pointer;
+            margin-left: 8px;
+        }
+        .pesquisa input[type="submit"]:hover {
+            background: #0056b3;
+        }
+          .footer {
+      border: 1px solid #fbf6f6;
+      padding: 10px;
+      margin: 5px;
+        background-color: #369dc5;
+        text-align: center;
+        display: flex;
+        justify-content: space-around;
+        position: fixed;
+        bottom: 0;
+        width: 100%;
+          }
+          .footer div{
+            text-align: center;
+          }    
+          </style>
+</head>
+<body>
+   <div class="header">
+        <img src="C:\Users\Empresa\Downloads\avatar">
+        <h1>Bem-vindo</h1>
+        <h1>Kailane Souza</h1>
+        <img src="imagens/login.png">
+    </div> 
+ <div class="pesquisa">
+            <form>
+                <input type="text" placeholder="Pesquisar consulta, exame ou especialidade...">
+                <input type="submit" value="Buscar">
+            </form>
+        </div>
+
+    
+  <footer>
+<footer class="footer">
+    <div>
+      <a href="#">
+        <img src="C:\Users\Empresa\Documents\aulas\aulas\pagina\imagens\home.png" alt="Home" style="width:28px;vertical-align:middle;">
+        <p>HOME</p>
+      </a>
+    </div>
+    <div>
+      <img src="imagens/medico.png" alt="Doutores" style="width:28px;vertical-align:middle;">
+      <p>DOUTORES</p>
+    </div>
+    <div>
+      <img src="imagens/calendario.png" alt="AGENDAR" style="width:28px;vertical-align:middle;">
+      <p>AGENDAR</p>
+    </div>
+    <div>
+      <img src="imagens/usuario.png" alt="Perfil" style="width:28px;vertical-align:middle;">
+      <p>PERFIL</p>
+    </div>
+  </footer>
+</body>
+</html>
+</style>
+</head>
+<body>
+
+</body>
+</html>
